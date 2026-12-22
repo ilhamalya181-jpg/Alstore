@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ALSTORE NOKOS</title>
+
+<style>
+body {
+  background:#101010;
+  color:white;
+  font-family:Arial,sans-serif;
+  text-align:center;
+  padding:20px;
+}
+h1 {
+  color:#00ff99;
+  font-size:35px;
+  text-shadow:0 0 12px #00ff99;
+}
+.subtitle {color:#aaa;}
+.card {
+  background:#202020;
+  border:1px solid #00cc77;
+  border-radius:15px;
+  padding:22px;
+  margin:20px 0;
+}
+.price {
+  color:#00ff99;
+  font-weight:bold;
+}
+button {
+  background:#00ff99;
+  color:black;
+  border:0;
+  padding:13px 25px;
+  border-radius:10px;
+  font-weight:bold;
+  font-size:15px;
+}
+.payment {
+  background:#252525;
+  padding:15px;
+  border-radius:12px;
+  margin-top:15px;
+}
+footer {
+  color:#777;
+  margin-top:30px;
+}
+</style>
+</head>
+
+<body>
+
+<h1>ALSTORE</h1>
+<p class="subtitle">DIGITAL STORE • NOKOS</p>
+<div class="card">
+<h2>📋 MENU ALSTORE</h2>
+
+<button onclick="document.getElementById('indo').scrollIntoView({behavior:'smooth'})">
+🇮🇩 NOKOS INDONESIA
+</button>
+
+<button onclick="document.getElementById('luar').scrollIntoView({behavior:'smooth'})">
+🌍 NOKOS LUAR NEGERI
+</button>
+
+<button onclick="document.getElementById('kontak').scrollIntoView({behavior:'smooth'})">
+📲 HUBUNGI ADMIN<div id="indo" class="card">
+<h2>🇮🇩 NOKOS INDONESIA</h2>
+<p>Stok dan harga hubungi admin.</p>
+</div>
+
+<div id="luar" class="card">
+<h2>🌍 NOKOS LUAR NEGERI</h2>
+<p>Stok dan harga hubungi admin.</p>
+</div>
+
+<div id="kontak" class="card">
+<h2>📲 HUBUNGI ADMIN</h2>
+<p>WhatsApp Admin ALSTORE</p>
+</div>
+</button>
+</div>
+<div class="card">
+<h2>🇮🇩 NOKOS INDONESIA</h2>
+<p>Stok: Hubungi admin</p>
+<p class="price">Harga: Tanya admin</p>
+
+<a href="https://wa.me/6287749144219" target="_blank">
+<button>PESAN SEKARANG</button>
+</a>
+</div>
+
+<div class="card">
+<h2>💳 METODE PEMBAYARAN</h2>
+<div class="payment">
+<p>💙 DANA</p>
+<p>💚 GoPay</p>
+</div>
+<p>Konfirmasi pembayaran melalui admin.</p>
+</div>
+
+<footer>
+<p>© 2026 ALSTORE</p>
+<p>Terima kasih sudah berbelanja!</p>
+</footer>
+
+</body>
+</html>
